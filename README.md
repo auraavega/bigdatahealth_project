@@ -2,11 +2,11 @@
 
 ## Deskripsi Project
 
-Project ini dibuat untuk memenuhi tugas tambahan mata kuliah Big Data dalam Dunia Kesehatan. 
-Fokus utama project ini adalah menerapkan prinsip reproduksibilitas, transparansi keputusan analitis, audit kode menggunakan Git, dan penalaran klinis pada data Rekam Medis Elektronik atau Electronic Health Record (EHR).
+Project ini merupakan implementasi pipeline analisis data kesehatan yang berfokus pada penerapan prinsip reproducibility, auditability, dan perlindungan privasi pada data Electronic Health Record (EHR). Studi kasus yang digunakan adalah analisis risiko sepsis menggunakan dataset dummy yang dirancang untuk mensimulasikan karakteristik data klinis tanpa melibatkan data pasien nyata.
 
-Kasus yang digunakan adalah prediksi risiko sepsis menggunakan dataset dummy. 
-Dataset ini tidak berasal dari pasien nyata, sehingga aman digunakan untuk latihan analisis dan dokumentasi.
+Pipeline dikembangkan menggunakan bahasa R dan mencakup proses pembuatan data, pembersihan data, refactoring kode, dokumentasi, version control menggunakan Git, serta transformasi privasi melalui pseudonymization dan generalisasi data. Selain itu, proyek ini juga menunjukkan bagaimana hasil analisis dapat dijelaskan secara transparan melalui indikator klinis yang mudah dipahami.
+
+Dengan pendekatan tersebut, project ini dapat digunakan sebagai contoh implementasi praktik analisis data kesehatan yang lebih transparan, terdokumentasi, dan mudah direproduksi.
 
 ## Tujuan
 
